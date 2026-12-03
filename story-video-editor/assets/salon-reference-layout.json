@@ -1,0 +1,61 @@
+{
+  "name": "AI女性沙龙认可版式",
+  "reference_size": [
+    576,
+    1024
+  ],
+  "output_size": [
+    1080,
+    1920
+  ],
+  "supersample": 4,
+  "safe_margin": 12,
+  "font_family": "Source Han Serif SC Heavy",
+  "font_filename": "Source Han Serif SC Heavy (TrueType).ttf",
+  "punctuation_font_filename": "timesbd.ttf",
+  "punctuation_characters": "·“”|",
+  "outline": 0,
+  "shadow": 0,
+  "styles": [
+    {
+      "id": "title",
+      "size": 59,
+      "top": 72,
+      "color": "#FFDE00",
+      "scale_y": 0.9310344827586207,
+      "scale_x": 0.9924242424242424
+    },
+    {
+      "id": "intro",
+      "size": 48,
+      "top": 137,
+      "color": "#FFFFFF",
+      "scale_y": 0.9148936170212766,
+      "scale_x": 1
+    },
+    {
+      "id": "promise",
+      "size": 49,
+      "top": 198,
+      "color": "#FFDE00",
+      "scale_y": 0.9375,
+      "scale_x": 1
+    },
+    {
+      "id": "detail",
+      "size": 30,
+      "top": 818,
+      "color": "#FFFFFF",
+      "scale_y": 0.9310344827586207,
+      "scale_x": 1
+    },
+    {
+      "id": "cta",
+      "size": 43,
+      "top": 868,
+      "color": "#FFDE00",
+      "scale_y": 0.9285714285714286,
+      "scale_x": 1
+    }
+  ]
+}

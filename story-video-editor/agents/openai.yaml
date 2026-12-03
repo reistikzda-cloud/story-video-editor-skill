@@ -1,0 +1,4 @@
+interface:
+  display_name: "内容成片智能体"
+  short_description: "对标文字样式、全曲库按故事线选BGM并定点，完成短视频自检与交付"
+  default_prompt: "使用 $story-video-editor，根据本期素材和主题制作短视频：按指定对标还原文字，检查全部BGM后按故事线选曲并定进出点，自检后交付成片、封面和发布文案。"
